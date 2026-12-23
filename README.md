@@ -7,8 +7,8 @@ Personal configuration files for my **Arch Linux** + **i3wm** setup, styled arou
 </p>
 
 <p align="center">
-  <img src="assets/rofi.png" alt="Rofi Launcher" width="40%">
-  <img src="assets/music.png" alt="rmpc & Terminal" width="60%">
+  <img src="assets/rofi.png" alt="Rofi Launcher" width="38%">
+  <img src="assets/music.png" alt="rmpc & Terminal" width="59%">
 </p>
 
 ---

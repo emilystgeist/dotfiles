@@ -8,7 +8,6 @@ bitwig-studio
 cbonsai
 cc65
 cheese
-claude-desktop-extra
 debtap
 dxvk-bin
 elektroid-git

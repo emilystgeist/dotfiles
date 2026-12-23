@@ -29,7 +29,6 @@ cbonsai
 cc65
 chafa
 cheese
-claude-desktop-extra
 cmake
 code
 copyparty
@@ -70,6 +69,7 @@ garcon
 gimp
 git
 github-cli
+gitleaks
 google-chrome
 gpart
 gparted

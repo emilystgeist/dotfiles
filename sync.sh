@@ -8,7 +8,7 @@ mkdir -p "$REPO_DIR/.config"
 SAFE_DIRS=(
   dunst fastfetch neofetch i3 kitty mpv oomox
   polybar rofi wiki-tui wlogout wttr yt-x yt-dlp
-  xdg-desktop-portal rmpc
+  xdg-desktop-portal rmpc cava nitrogen
 )
 
 for dir in "${SAFE_DIRS[@]}"; do

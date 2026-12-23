@@ -1,0 +1,15 @@
+*secret*
+*.env
+*.key
+*.pem
+.DS_Store
+
+# App caches, databases, and state
+*.db
+*.sqlite
+*.sql
+*.log
+*.pid
+*history*
+session/
+state

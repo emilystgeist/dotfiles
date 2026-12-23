@@ -1,0 +1,50 @@
+# ~/.config/wiki-tui/config.toml
+
+# =============================
+# API Settings
+# =============================
+[api]
+base_url = "https://en.wikipedia.org/"
+# Wikipedia User-Agent to avoid 403 errors
+user_agent = "wiki-tui/0.9.1 (https://github.com/Builditluc/wiki-tui)"
+# Default language (en = English)
+language = "en"
+
+# =============================
+# UI Settings
+# =============================
+[ui]
+# Theme colors: "dark" or "light"
+theme = "dark"
+# Show search results in a sidebar (true/false)
+sidebar = true
+# Number of search results per page
+search_results = 10
+
+# =============================
+# Key Bindings (optional)
+# =============================
+[keys]
+# Quit the program
+quit = "q"
+# Search
+search = "/"
+# Go back to search results
+back = "b"
+# Open link in default browser
+open = "o"
+# Navigate using Vim-style keys
+up = "k"
+down = "j"
+left = "h"
+right = "l"
+
+# =============================
+# Logging Settings
+# =============================
+[logging]
+# Show debug messages
+debug = false
+# Show warnings (like HTTP 403) in the UI
+warn = true
+
